@@ -1,5 +1,6 @@
 ## [0.3.0]
 
+- Requires Ruby 4.0.10 or later.
 - `DL::Core::CLI#default_rate_limit`: the seconds between requests when neither `--rate-limit` nor `<PREFIX>_RATE_LIMIT` is set. It defaults to 3. A gem whose source allows fewer requests overrides it (osf-dl uses 36).
 
 ## [0.2.0]

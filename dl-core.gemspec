@@ -14,7 +14,7 @@ Gem::Specification.new do |spec|
   spec.homepage = 'https://github.com/xoengineering/dl-core'
 
   spec.license = 'MIT'
-  spec.required_ruby_version = '>= 4.0.7'
+  spec.required_ruby_version = '>= 4.0.10'
 
   spec.metadata['allowed_push_host'] = 'https://rubygems.org'
   spec.metadata['homepage_uri']      = spec.homepage
